@@ -124,7 +124,7 @@
 .bg-container-9 {
     background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-static-website/seabg.png");
     background-size: cover;
-    height: 100vh;
+    min-height: 100vh;
 }
 
 .margin {
@@ -152,8 +152,9 @@
 
 .bg-container---0 {
     background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-static-website/seabg.png");
+    min-height: 100vh;
     background-size: cover;
-    height: 700px;
+    background-position: center;
 }
 
 .matter-container {
@@ -219,4 +220,45 @@
 
 .detailed-view-card-text-container {
     padding: 16px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+
+@media screen and (max-width: 768px) {
+
+    .favourite-place-card-container {
+        padding: 12px;
+        align-items: center;
+    }
+
+    .favourite-place-card-heading {
+        font-size: 18px;
+    }
+
+    .favourite-place-card-description {
+        font-size: 12px;
+    }
+
+    .favourite-place-card-image {
+        width: 70px;
+        height: 90px;
+    }
+
+    .margin,
+    .margin--2 {
+        margin: 10px;
+    }
+
+    .button {
+        width: 120px;
+    }
+
+    .detailed-view-card-container {
+        margin: 10px;
+    }
 }
